@@ -100,5 +100,6 @@
             .finally(() => {
                 mensagem.classList.remove("carregando")
                 btnEnviar.disabled = false
+                campo.focus()
             });
     }
