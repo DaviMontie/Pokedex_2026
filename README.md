@@ -1,0 +1,3 @@
+Maior dificuldade e como resolvi 
+
+Minha maior dificuldade foi fazer a cartinha ficar escondida no início e aparecer somente quando o Pokémon fosse pesquisado, sem atrapalhar as animações. No começo, estava ficando muito complicado, porque eu precisava ficar adicionando e removendo várias classes pelo JavaScript. Pesquisando uma forma mais simples de resolver isso, encontrei os seletores de atributo do CSS, como #conteudo[hidden]. Percebi que podia usar o atributo hidden para controlar quando a cartinha deveria ficar escondida, enquanto o CSS cuidava da animação. Isso resolveu boa parte do problema e achei muito mais prático do que ficar trabalhando com tantas classes diferentes.

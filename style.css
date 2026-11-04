@@ -1,0 +1,200 @@
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px 12px;
+      background-color: #f2f2f2;
+      background-image: url("https://static.vecteezy.com/ti/vetor-gratis/p1/8749883-ondulado-geometrico-fundo-design-fundo-branco-com-elementos-geometricos-abstratos-papel-arte-estilo-para-capa-design-poster-folheto-web-vetor.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center center;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .formulario {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      max-width: 480px;
+      margin: 20px auto;
+    }
+
+    input {
+      flex: 1;
+      min-width: 0;
+      height: 40px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      padding: 8px 12px;
+      font: inherit;
+    }
+
+    button {
+      width: 100px;
+      height: 40px;
+      border-radius: 5px;
+      border: none;
+      background-color: #4caf50;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+
+    .cabecalho{
+      width: fit-content;
+      text-align: center;
+      background-color: #f7f8f7;
+      color: rgb(0, 0, 0);
+      padding: 20px;
+      border-radius: 5px;
+      margin: 0 auto 20px;
+    }
+
+    .sombra{
+      box-shadow: 0px 5px 30px #00000083;
+    }
+
+
+    .carta {
+      width: 100%;
+      max-width: 400px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    /* Opacity e transform são animáveis; display: none não é. */
+    #conteudo {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity .3s ease, transform .3s ease;
+    }
+
+    #conteudo.oculto {
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+    }
+
+    #conteudo[hidden] { display: none !important; }
+
+    #imagem {
+      display: block;
+      margin: 0 auto 20px;
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+    }
+
+    h1 { font-size: 1.5rem; }
+
+    .balao-textos {
+      background-color: #bdbebd46;
+      box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+      color: #000;
+      padding: 10px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+
+    .balao-textos p { margin: 8px 0; }
+
+    .flex-v {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .flex-h {
+      display: flex;
+      gap: 15px;
+      width: 100%;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+
+    .flex-h p {
+      margin: 0;
+      font-size: 14px;
+      width: 90px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .W-C { flex-wrap: wrap; justify-content: center; }
+
+    .habilidade {
+      background-color: #999b9986;
+      color: #000;
+      box-shadow: 0 0 5px rgba(0, 0, 0, .2);
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin: 5px 0;
+    }
+
+    .barra {
+      flex-grow: 1;
+      height: 20px;
+      background-color: #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .barra-Filha {
+      height: 100%;
+      background-color: #4caf50;
+      border-radius: 10px;
+      width: 0;
+      transition: width .4s ease;
+      text-align: center;
+      color: white;
+      font-size: 12px;
+      line-height: 20px;
+      font-weight: bold;
+    }
+
+    #Tipos { margin-top: 10px; margin-bottom: 12px; }
+
+    #Tipos img {
+      display: block;
+      width: 65px;
+      height: 30px;
+      object-fit: contain;
+    }
+
+    #Habilidades { margin-top: 10px; }
+    #atributos { margin-top: 20px; }
+
+    #mensagem { margin: 0; color: #555; }
+    #mensagem:empty { display: none; }
+
+    #mensagem.carregando::before {
+      content: "";
+      display: inline-block;
+      width: 13px;
+      height: 13px;
+      margin-right: 8px;
+      vertical-align: -2px;
+      border: 2px solid #d1d1d1;
+      border-top-color: #4caf50;
+      border-radius: 50%;
+      animation: girar .7s linear infinite;
+    }
+
+    @keyframes girar { to { transform: rotate(360deg); } }
+
+    .cabecalho {
+      text-align: center;
+    }
+
+    .cabecalho h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Aluno: DAVI MONTANHEIRO -->
+
+  <header class="cabecalho">
+    <h1>Pokédex</h1>
+  </header>
+  <form class="formulario" id="formulario">
+    <input class="sombra" type="text" id="procura" placeholder="Digite o nome do Pokémon" aria-label="Nome do Pokémon">
+    <button class="sombra" type="submit" id="submit">ENVIAR</button>
+    <button class="sombra" type="button" id="aleatorio">ALEATÓRIO</button>
+  </form>
+
+  <section id="resultado">
+  <div class="carta sombra">
+    <p id="mensagem" role="status" aria-live="polite">Pesquise um Pokémon para ver as informações.</p>
+
+    <div id="conteudo" class="oculto" hidden>
+      <img id="imagem" alt="Imagem do Pokémon">
+      <h1 id="nome"></h1>
+
+      <div class="balao-textos">
+        <p id="Altura"></p>
+        <p id="Peso"></p>
+      </div>
+
+      <div class="flex-v">
+        <strong>Tipo</strong>
+        <div id="Tipos" class="flex-h W-C"></div>
+      </div>
+
+      <div class="flex-v">
+        <strong>Habilidades</strong>
+        <div id="Habilidades" class="flex-h W-C"></div>
+      </div>
+
+      <div id="atributos">
+        <div class="flex-h"><div class="barra"><div class="barra-Filha"></div></div><p>HP</p></div>
+        <div class="flex-h"><div class="barra"><div class="barra-Filha"></div></div><p>Defesa</p></div>
+        <div class="flex-h"><div class="barra"><div class="barra-Filha"></div></div><p>Ataque</p></div>
+        <div class="flex-h"><div class="barra"><div class="barra-Filha"></div></div><p>Velocidade</p></div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
