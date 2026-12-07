@@ -87,7 +87,7 @@
                 }
 
             
-                conteudo.hidden = false
+                conteudo.classList.remove("escondido")
                 setTimeout(() => {
                     conteudo.classList.remove("oculto")
                     mensagem.innerText = ""
